@@ -4,9 +4,9 @@ Vyperia Engine is a performance-focused fork of **OS Engine**, which itself is b
 
 ## Vyperia Engine
 
-- Maintained by [ltseverydayyou](https://github.com/ltseverydayyou)
+- Maintained by [ltseverydayyou](https://gitlab.com/ltseverydayyou)
 - Focused on dense-chart performance, memory cleanup, gameplay-side control, HUD customization, and chart-editor reliability.
-- Repository: [ltseverydayyou/Vyperia-Engine](https://github.com/ltseverydayyou/Vyperia-Engine)
+- Repository: [ltseverydayyou/Vyperia-Engine](https://gitlab.com/ltseverydayyou/Vyperia-Engine)
 
 ### Vyperia additions
 
