@@ -137,7 +137,7 @@ class TitleState extends MusicBeatState
 		#if CHECK_FOR_UPDATES
 		if(ClientPrefs.checkForUpdates && !closedState) {
 			trace('checking for update');
-			var http = new haxe.Http("https://ltseverydayyou.gitlab.io/Vyperia-Engine/gitVersion.txt");
+			var http = new haxe.Http("https://ltseverydayyou.github.io/Vyperia-Engine/gitVersion.txt");
 
 			http.onData = function (data:String)
 			{
