@@ -88,14 +88,6 @@ class StageData {
 		{
 			return null;
 		}
-		try
-		{
-			return cast Json.parse(rawJson);
-		}
-		catch(e:Dynamic)
-		{
-			trace('Could not parse stage data for ' + stage + ': ' + Std.string(e));
-			return null;
-		}
+		return cast Json.parse(rawJson);
 	}
 }

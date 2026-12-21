@@ -43,7 +43,7 @@ class OutdatedState extends MusicBeatState
 		if(!leftState) {
 			if (controls.ACCEPT) {
 				leftState = true;
-				CoolUtil.browserLoad("https://github.com/ltseverydayyou/Vyperia-Engine/releases");
+				CoolUtil.browserLoad("https://gitlab.com/ltseverydayyou/Vyperia-Engine/-/releases");
 			}
 			else if(controls.BACK) {
 				leftState = true;

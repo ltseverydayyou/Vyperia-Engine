@@ -103,16 +103,10 @@ class LoadingState extends MusicBeatState
 		{
 			@:privateAccess
 			if (!LimeAssets.libraryPaths.exists(library))
-			{
-				trace('Missing asset library: ' + library + ' (continuing without it)');
-				return;
-			}
+				throw "Missing library: " + library;
 
-			var callback = callbacks.add('library:' + library);
-			Assets.loadLibrary(library).onComplete(function (_) { callback(); }).onError(function (_) {
-				trace('Could not load asset library: ' + library + ' (continuing without it)');
-				callback();
-			});
+			var callback = callbacks.add("library:" + library);
+			Assets.loadLibrary(library).onComplete(function (_) { callback(); });
 		}
 	}
 	
